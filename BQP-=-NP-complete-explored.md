@@ -1,0 +1,1 @@
+https://quantumcomputing.stackexchange.com/questions/13062/can-quantum-computers-be-used-to-solve-p-np
