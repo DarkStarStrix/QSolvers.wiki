@@ -1,0 +1,1 @@
+[Deep Quantum Neural Networks] (https://docs.google.com/document/d/1at399lzTwYKCkPfCrVAEWoMOFRzQT78dpJs8RuL04_Y/edit?usp=sharing)
