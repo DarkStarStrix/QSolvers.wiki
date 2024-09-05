@@ -1,0 +1,1 @@
+[Quantum optimization explained simplified](https://docs.google.com/document/d/1-IooGyrQCsQbLcnmthlsXvkgWf-SplnH3-6h88_2XKE/edit?usp=sharing)
