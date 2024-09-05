@@ -1,0 +1,1 @@
+[Title:  Quantum Computation and NP-Complete Problems a Multidimensional Monograph ](https://docs.google.com/document/d/1wjOxYFK-UdtB6u81wT7nhFsEsqdmUmYibQKFLJxuXL8/edit?usp=sharing)
